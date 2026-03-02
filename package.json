@@ -1,8 +1,11 @@
 {
-  "name": "growlines",
+	"name": "growlines",
 	"displayName": "GrowLines",
-	"description": "",
-	"version": "0.0.1",
+	"description": "When moving down from the last line, a new row is added.",
+	"icon": "doc/icon.png",
+	"version": "1.0.0",
+	"repository": "https://github.com/kuone314/VSCodeExtension-GrowLInes",
+	"publisher": "kuone",
 	"engines": {
 		"vscode": "^1.105.0"
 	},
