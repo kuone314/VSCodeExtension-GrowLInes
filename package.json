@@ -10,14 +10,15 @@
 		"Other"
 	],
 	"activationEvents": [
-        "onCommand:growlines.helloWorld"
+    "*"
 	],
 	"main": "./out/extension.js",
 	"contributes": {
-		"commands": [
+		"keybindings": [
 			{
-				"command": "growlines.helloWorld",
-				"title": "Hello World"
+				"key": "down",
+				"command": "growlines.execute",
+				"when": "textInputFocus && editorTextFocus"
 			}
 		]
 	},
